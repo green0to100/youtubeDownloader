@@ -14,4 +14,4 @@ url 입력을 통해 유투브 영상 파일을 다운로드 받을 수 있는 �
 ## 환경 설정 및 실행 방법
 - **필수 패키지 설치**: pip install yt-dlp
 - **FFmpeg 설치**: winget install Gyan.FFmpeg 실행 후 터미널 재시작
-- **프로그램 실행**: python downloader.py
+- **프로그램 실행**: python downloader-gui-queue.py
