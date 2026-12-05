@@ -13,7 +13,7 @@ class DownloadStoppedError(Exception):
 class YoutubeDownloaderApp:
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("유튜브 대기열 다운로더")
+        self.root.title("유튜브 대기열 다운로더 v0.1")
         self.root.geometry("620x490")
         self.root.resizable(False, False)
 
